@@ -5,7 +5,9 @@
 </div>
 <h5 align="center">i'm using github for ponytown, if you want to know more about me specifically, you can check out my rentry that i have linked.</h5>
 
-<div align="center"> ![](https://files.catbox.moe/gr4556.webp)
+<p align="center">
+  <img src="https://files.catbox.moe/gr4556.webp"/>
+</p>
 
 <h3 align="center">howdy, the names kris. my pronouns are he/she and sometimes they/them. my preferences change per day, feel free to ask which i prefer at the moment!</h3>
 
