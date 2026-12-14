@@ -1,6 +1,6 @@
-<div align="center">
-
-![](https://files.catbox.moe/zc9eul.webp)
+<p align="center">
+  <img src="https://files.catbox.moe/gwtgh6.webp"/>
+</p>
 
 </div>
 <h5 align="center">i'm using github for ponytown, if you want to know more about me specifically, you can check out my strawpage that i have linked.</h5>
