@@ -19,4 +19,6 @@
 
 <h6 align="center">* interacting is very much encouraged!! i love talking to new people & making friends, but i can be pretty socially inept or shy at times. so if i seem dry, i promise it's not you!</h4>
 
-![](https://files.catbox.moe/gr4556.webp)
+<p align="center">
+  <img src="https://files.catbox.moe/gr4556.webp"/>
+</p>
