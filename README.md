@@ -3,7 +3,7 @@
 ![](https://files.catbox.moe/zc9eul.webp)
 
 </div>
-<h5 align="center">i'm using github for ponytown, if you want to know more about me specifically, you can check out my rentry that i have linked.</h5>
+<h5 align="center">i'm using github for ponytown, if you want to know more about me specifically, you can check out my strawpage that i have linked.</h5>
 
 <p align="center">
   <img src="https://files.catbox.moe/gr4556.webp"/>
