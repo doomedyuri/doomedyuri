@@ -9,7 +9,7 @@
   <img src="https://files.catbox.moe/gr4556.webp"/>
 </p>
 
-<h3 align="center">howdy, the names kris. my pronouns are he/she and sometimes they/them. my preferences change per day, feel free to ask which i prefer at the moment!</h3>
+<h3 align="center">howdy! i use a plethora of names. michael, kris, and fritz included. my pronouns are he/she
 
 <h6 align="center">
   * i'm usually off-tab while playing ponytown, so unless you see me moving and/or talking, i'm probably not looking at the game. if you want my attention, please whisper me and i'll get back to you asap!
