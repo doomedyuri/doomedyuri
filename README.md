@@ -15,7 +15,6 @@
 <p align="center">
   <img src="https://files.catbox.moe/gr4556.webp"/>
 </p>
-
 <p align="center">
   <img src="https://files.catbox.moe/2dz7es.webp"/>
 </p>
