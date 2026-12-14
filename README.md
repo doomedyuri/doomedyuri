@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://files.catbox.moe/gwtgh6.webp"/>
+  <img src="https://files.catbox.moe/2dz7es.webp"/>
 </p>
 
 </div>
