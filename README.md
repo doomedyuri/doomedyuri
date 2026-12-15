@@ -7,7 +7,7 @@
 <h6 align="center">
   🟢 = online and active! feel free to walk up and talk to me! </h4>
   <h6 align="center"> 🌙 = off-tab but i do check-ins! whisper me and i'll get back to you asap! </h4>
-  <h6 align="center"> ⛔ = i'm off-tab and not really checking in. may or may not respond to your messages. </h4>
+  <h6 align="center"> ⛔ = i'm off-tab and not really checking in. may or may not respond to your whisper. </h4>
 
 <h align="center">C+H friendly! i love when people sit or cuddle with my horse. don't be shy! just keep in mind i may suddenly leave without saying anything or just forget to tab back in to avoid getting kicked for being afk...</h4>
 
