@@ -5,7 +5,9 @@
 <h3 align="center">howdy! i use a plethora of names. michael, kris, and fritz included. you can also call me by the name of the pony i'm currently using!
 
 <h6 align="center">
-  * 🟢 = on-tab and active! feel free to walk up and talk to me! 🌙 = off-tab but i do occasional check-ins! if you'd like to say something to me, leave me a message by whispering! i'll get back to you asap! ⛔ = i'm off-tab and not really checking in. may or may not respond to your messages. 
+  * 🟢 = on-tab and active! feel free to walk up and talk to me! 
+  🌙 = off-tab but i do occasional check-ins! whisper me and i'll get back to you asap!
+  ⛔ = i'm off-tab and not really checking in. may or may not respond to your messages. 
 </h4>
 
 <h6 align="center">* C+H friendly! i love when people sit or cuddle with my horse. don't be shy! just keep in mind i may suddenly leave without saying anything or just forget to tab back in to avoid getting kicked for being afk...</h4>
