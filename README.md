@@ -18,7 +18,7 @@
 </p>
 
 </div>
-<h6 align="center">i'm using github for ponytown. if you want to know more about me specifically, you can check out my strawpage that i have linked!</h5>
+<h6 align="center">i'm using github for ponytown. if you want to know more about me personally, you can check out my strawpage that i have linked!</h5>
 
 <p align="center">
   <img src="https://files.catbox.moe/gwtgh6.webp"/>
