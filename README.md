@@ -21,6 +21,6 @@
 <h6 align="center">i'm using github for ponytown. if you want to know more about me specifically, you can check out my strawpage that i have linked!</h5>
 
 <p align="center">
-  <img src="[https://files.catbox.moe/2dz7es.webp](https://static.wikia.nocookie.net/frick-fazbears/images/1/15/Glamfreddyrender.png/revision/latest?cb=20261113232419)"/>
+  <img src="https://files.catbox.moe/stvwl4.webp"/>
 </p>
 
