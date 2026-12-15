@@ -5,7 +5,7 @@
 <h3 align="center">howdy! i use a plethora of names. michael, kris, and fritz included. you can also call me by the name of the pony i'm currently using!
 
 <h6 align="center">
-  * 🟢 = on-tab and active! feel free to walk up and talk to me! </h4>
+  🟢 = on-tab and active! feel free to walk up and talk to me! </h4>
   <h6 align="center"> 🌙 = off-tab but i do occasional check-ins! whisper me and i'll get back to you asap! </h4>
   <h6 align="center"> ⛔ = i'm off-tab and not really checking in. may or may not respond to your messages. </h4>
 
